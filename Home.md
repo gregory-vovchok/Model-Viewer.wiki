@@ -1,7 +1,5 @@
 Welcome to the Model-Viewer wiki!
 
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE"><img src="https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" alt="IMAGE ALT TEXT"></a>
+  <a href="https://youtu.be/Uzg5oUdLpeA"><img src="https://gyazo.com/06ff6f8839e13c9d01691258d2cf2276"></a>
 </div>
-
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://youtu.be/Uzg5oUdLpeA)
