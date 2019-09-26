@@ -1,3 +1,3 @@
 Welcome to the Model-Viewer wiki!
 
-<video src="https://www.youtube.com/watch?v=Uzg5oUdLpeA" width="320" height="200" controls preload></video>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Uzg5oUdLpeA" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
